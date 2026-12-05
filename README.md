@@ -1,8 +1,7 @@
-# Portal de Desafio — Vitor Bordados
+# Portal de Desafio — 
 
-Portal de processo seletivo para programadores de bordado da Vitor Bordados.
+Portal de processo seletivo para programadores de bordado
 
-Repositório: https://github.com/Vitorfran/Desafio-Vaga-Vitorbordados
 
 ## Quem somos
 
