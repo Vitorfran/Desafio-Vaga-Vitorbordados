@@ -1,74 +1,74 @@
-# Portal de Desafio — 
+# Challenge Portal — 
 
-Portal de processo seletivo para programadores de bordado
+Hiring portal for embroidery digitizers
 
 
-## Quem somos
+## About us
 
-A Vitor Bordados é uma empresa de Blumenau, Santa Catarina, com foco no
-fornecimento de matrizes de bordado e no atendimento de pequenas quantidades.
-O portal aproxima a empresa de profissionais de bordado e organiza todo o
-processo de seleção em um só lugar.
+Vitor Bordados is a company based in Blumenau, Santa Catarina, focused on
+supplying embroidery designs and serving small-quantity orders.
+The portal connects the company with embroidery professionals and organizes the
+entire selection process in one place.
 
-## Funcionalidades
+## Features
 
-- Cadastro e login de candidatos pelo Supabase Auth.
-- Controle de acesso por função: candidato e administrador.
-- Perfil profissional com experiência em Wilcom, nível, idioma, localização,
-  portfólio e descrição.
-- Publicação de desafios com briefing e arquivos de referência.
-- Envio de arquivos de resultado em formatos de bordado e imagem.
-- Painel administrativo com candidatos, entregas, arquivos e avaliações.
-- Alteração do status da candidatura para enviado, análise, aprovado ou
-  desclassificado.
-- Tela institucional “Quem somos”.
+- Candidate registration and login through Supabase Auth.
+- Role-based access control: candidate and administrator.
+- Professional profile with Wilcom experience, skill level, language, location,
+  portfolio, and description.
+- Challenge publishing with a brief and reference files.
+- Submission of result files in embroidery and image formats.
+- Admin dashboard with candidates, submissions, files, and evaluations.
+- Application status updates to submitted, under review, approved, or
+  disqualified.
+- Institutional “Quem somos” screen.
 
 ## Stack
 
 - React + Vite
-- Supabase Auth, PostgreSQL e Storage
+- Supabase Auth, PostgreSQL, and Storage
 - Lucide React
-- Vercel para hospedagem do frontend
+- Vercel for frontend hosting
 
-## Executar localmente
+## Run locally
 
 ```bash
 pnpm install
 pnpm dev
 ```
 
-Crie um arquivo `.env` com as variáveis públicas do Supabase:
+Create a `.env` file with the public Supabase variables:
 
 ```env
 VITE_SUPABASE_URL=https://seu-projeto.supabase.co
 VITE_SUPABASE_PUBLISHABLE_KEY=sua_chave_publica
 ```
 
-Nunca coloque a chave secreta do Supabase em uma variável `VITE_` ou no
+Never put the Supabase secret key in a `VITE_` variable or in the
 frontend.
 
-## Banco de dados
+## Database
 
-Execute `database/supabase-schema.sql` no SQL Editor do Supabase. Para bancos
-que já possuem as tabelas, execute também as migrações em
+Run `database/supabase-schema.sql` in the Supabase SQL Editor. For databases
+that already have the tables, also run the migrations in
 `database/migrations/`.
 
-## Produção na Vercel
+## Production on Vercel
 
-Configure `VITE_SUPABASE_URL` e `VITE_SUPABASE_PUBLISHABLE_KEY` no ambiente
-**Production** da Vercel e faça um novo deploy após qualquer alteração.
+Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in the Vercel
+**Production** environment and deploy again after any change.
 
-O arquivo `vercel.json` mantém as rotas da aplicação React funcionando,
-incluindo `/admin/login`.
+The `vercel.json` file keeps the React application routes working,
+including `/admin/login`.
 
-## Estrutura principal
+## Main structure
 
-- `src/main.jsx` — entrada da aplicação e navegação do candidato.
-- `src/components/Login.jsx` — autenticação.
-- `src/components/Dashboard.jsx` — visão geral do candidato.
-- `src/components/Desafio.jsx` — briefing, referências e envio de arquivos.
-- `src/components/Admin.jsx` — painel administrativo.
-- `src/components/QuemSomos.jsx` — apresentação institucional.
-- `src/styles.css` — identidade visual e responsividade.
-- `database/` — schema e migrações do Supabase.
-- `public/logo.png` — logo da Vitor Bordados.
+- `src/main.jsx` — application entry point and candidate navigation.
+- `src/components/Login.jsx` — authentication.
+- `src/components/Dashboard.jsx` — candidate overview.
+- `src/components/Desafio.jsx` — brief, references, and file submission.
+- `src/components/Admin.jsx` — admin dashboard.
+- `src/components/QuemSomos.jsx` — institutional presentation.
+- `src/styles.css` — visual identity and responsiveness.
+- `database/` — Supabase schema and migrations.
+- `public/logo.png` — Vitor Bordados logo.
